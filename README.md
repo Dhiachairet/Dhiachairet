@@ -1,24 +1,43 @@
-#  Hi, I'm Dhia Chairet
+<p align="center">
+  <a href="https://mohamed-dhia-chairet.vercel.app">
+    <img src="./assets/banner.svg" width="100%" alt="Hi, I'm Dhia. I build full-stack apps that actually ship. Final-year software engineering student at TEK-UP University, open to a 6-month PFE internship from February 2027." />
+  </a>
+</p>
 
-Software Engineering student @ TEK-UP.
-Previously: CS & Multimedia @ ISIMG.
+<p align="center">
+  <a href="https://mohamed-dhia-chairet.vercel.app"><b>Portfolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dhia-chairet-baba16249/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:mohameddhia.chairet@gmail.com"><b>Email</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://mohamed-dhia-chairet.vercel.app/DhiaChairetResume.pdf"><b>Resume (PDF)</b></a>
+</p>
 
-Full-stack developer working with Next.js, MERN Stack , Spring Boot, Symfony, Flutter, and Docker.
+## About
 
-Always learning. Always building.
+I'm a final-year Software Engineering student at TEK-UP University with four internships building full-stack applications in Java/Spring Boot, Angular and MERN. My focus is reliable backends, from REST APIs and role-based security to parallel processing and database performance, and products that integrate AI models.
 
+I'm looking for a **6-month end-of-studies internship (PFE) in full-stack development, from February 2027**. Based in Tunis, open to relocation.
 
-<!--
-**Dhiachairet/Dhiachairet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Experience
 
-Here are some ideas to get you started:
+| Company | Role | What I built |
+| --- | --- | --- |
+| **AMSYS Consulting**<br><sub>Jul–Sep 2026 · Remote</sub> | Full-Stack Developer Intern | A supplier integration service that puts 4 flight and hotel APIs behind one REST API using a hexagonal design, with parallel searches on Java virtual threads and idempotent bookings. Also the master catalogue service and its Angular admin app. |
+| **Mammut Web Solutions**<br><sub>2023 and 2025 · Remote</sub> | Mobile & Web Developer Intern | A Flutter quiz app for medical professionals, the Node.js/Express API behind it, and a MERN admin dashboard to manage it. |
+| **IResCoMath Lab**<br><sub>Feb–Jun 2024 · Tunis</sub> | Full-Stack Developer Intern | A research management system for 30+ members, with publications synced automatically from DBLP. |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[AI Interview Simulator](https://github.com/Dhiachairet/Ai-Interview-Simulator)**<br><sub>[Live demo](https://ai-interview-simulator-xi-umber.vercel.app)</sub> | Real-time voice mock interviews with 4 interviewer personas, questions tailored to your CV, and a scored feedback report after the call. | React, Node.js, MongoDB, Vapi AI, Gemini |
+| **[LearnAI Hub](https://github.com/Dhiachairet/LearnAI-Hub-E-Learning-platform)**<br><sub>[Live demo](https://learn-ai-hub-e-learning-platform-nx.vercel.app)</sub> | An e-learning platform with admin, instructor and student portals, an AI assistant that answers from course content, and automatic certificates. | Next.js, TypeScript, MongoDB, OpenAI, Gemini |
+| **[Employee Management System](https://github.com/Dhiachairet/Employee-Management-System-EMS-)** | An HR platform for 4 roles with leave workflows, stateless JWT security and Docker deployment. | Spring Boot 3, Spring Security, MySQL, Docker |
+
+## Stack
+
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack: Java, Spring Boot, TypeScript, Next.js, React, Angular, Node.js, Express.js, PostgreSQL, MongoDB, Docker, Flutter, Symfony, OpenAI, Gemini" />
+</p>
